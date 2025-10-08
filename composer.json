@@ -1,0 +1,7 @@
+{
+    "name": "rrframework/rrframework",
+    "description": "Request/Response Framework for learning purposes",
+    "require-dev": {
+        "phpunit/phpunit": "^12.3"
+    }
+}
