@@ -3,5 +3,8 @@
     "description": "Request/Response Framework for learning purposes",
     "require-dev": {
         "phpunit/phpunit": "^12.3"
+    },
+    "require": {
+        "symfony/http-foundation": "^7.3"
     }
 }
